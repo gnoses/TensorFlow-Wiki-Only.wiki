@@ -1,6 +1,6 @@
 ## 1. Installation
 
-Tensorflow.org 에서 제공하는 Docker image (https://www.tensorflow.org/versions/master/get_started/os_setup.html#docker_install) 를 이용하여, windows 7 에서 사용
+Tensorflow.org 에서 제공하는 Docker image (https://www.tensorflow.org/versions/master/get_started/os_setup.html#docker_install) 를 이용하여, windows에서 설치 후iPython notebook 으로 코딩
 
 a. Docker win64 toolbox 설치
 
