@@ -6,7 +6,7 @@ a. Docker win64 toolbox 설치
 
 b. Windows 의 경우 default 로 MINGW 로 연결
 
-c. Docker image 로 virtual machine 생성 & 실행
+c. Docker image 로 virtual machine 생성 & 실행 (최초 실행시 다운로드)
 
     docker run -dit -v //c//Users//User/:/media/disk -p 8888:8888 b.gcr.io/tensorflow/tensorflow:latest-devel-gpu
 
