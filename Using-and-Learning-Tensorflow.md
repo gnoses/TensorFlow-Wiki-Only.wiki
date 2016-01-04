@@ -14,7 +14,7 @@ d. Virtual machine 실행
 
     docker exec -ti [docker-id] bash
 
-e. iPython notebook (Jupyter) 실행 (그 전에 docker ps 로 docker id 확인)
+e. iPython notebook (Jupyter) 실행 (그 전에 docker ps 로 docker id 확인. 내 경우 d61845c08e04 였슴)
 
     ipython notebook --ip='*'
 
