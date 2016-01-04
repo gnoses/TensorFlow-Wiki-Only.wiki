@@ -10,11 +10,11 @@ c. Docker image 로 virtual machine 생성 & 실행
 
     docker run -dit -v //c//Users//User/:/media/disk -p 8888:8888 b.gcr.io/tensorflow/tensorflow:latest-devel-gpu
 
-d. Virtual machine 실행
+d. Virtual machine 실행 (그 전에 docker ps 로 docker-id 확인. 내 경우 d61845c08e04 였슴)
 
     docker exec -ti [docker-id] bash
 
-e. iPython notebook (Jupyter) 실행 (그 전에 docker ps 로 docker id 확인. 내 경우 d61845c08e04 였슴)
+e. iPython notebook (Jupyter) 실행 
 
     ipython notebook --ip='*'
 
