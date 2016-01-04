@@ -9,13 +9,17 @@ a. Docker win64 toolbox 설치
 b. Windows 의 경우 default 로 MINGW 로 연결
 
 c. Docker image 로 virtual machine 생성 & 실행
+
     docker run -dit -v //c//Users//User/:/media/disk -p 8888:8888 b.gcr.io/tensorflow/tensorflow:latest-devel-gpu
 
 d. Virtual machine 실행
+
     docker exec -ti [docker-id] bash
 
 e. iPython notebook (Jupyter) 실행 (그 전에 docker ps 로 docker id 확인)
+
     ipython notebook --ip='*'
 
 f. 브라우저에서 notebook 폴더 연결
+
     http://192.168.99.100:8888/
