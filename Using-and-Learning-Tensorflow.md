@@ -18,6 +18,10 @@ e. iPython notebook (Jupyter) 실행 (그 전에 docker ps 로 docker id 확인.
 
     ipython notebook --ip='*'
 
-f. 브라우저에서 notebook 폴더 연결
+g. 브라우저에서 notebook 폴더 연결 
 
-    http://192.168.99.100:8888/
+    http://MYIP:8888/
+
+f. ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서 확인 가능
+
+    docker-machine ls
