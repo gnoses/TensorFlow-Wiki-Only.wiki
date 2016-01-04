@@ -1,5 +1,3 @@
-# Using and Learning TensorFlow
-
 ## 1. Installation
 
 Tensorflow.org 에서 제공하는 Docker image (https://www.tensorflow.org/versions/master/get_started/os_setup.html#docker_install) 를 이용하여, windows 7 에서 사용
