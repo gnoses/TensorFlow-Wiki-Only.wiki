@@ -28,7 +28,8 @@ f. ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서
 
 ## 2. Basic Functions
 
-matrix, constant 연산에 필요한 식들을 만들고, run 명령을 통해 한꺼번에 c 코드로 돌림
+matrix, constant 연산에 필요한 식들을 만들고, run 명령을 통해 한꺼번에 c 코드로 돌림.
+Functional language 여서 operation (함수 e.g. 곱하기, 나누기) 를 variable 에 담을 수 있음.
 
 state = state + 1 을 위한 예제
 
