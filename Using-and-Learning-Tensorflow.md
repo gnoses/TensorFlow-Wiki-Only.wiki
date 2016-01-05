@@ -25,3 +25,10 @@ g. 브라우저에서 notebook 폴더 연결
 f. ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서 확인 가능
 
     docker-machine ls
+
+## Trouble shooting
+
+a. 가끔 InteractiveSession 이 제대로 안닫혀 잘돌던 코드도 오류가 나는경우가 있다. 다시 open & close 하는 코드를 실행하고 돌리면 잘 됨.
+
+    sess = tf.InteractiveSession()
+    sess.close()
