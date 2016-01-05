@@ -6,7 +6,7 @@ a. Docker win64 toolbox 설치
 
 b. Windows 의 경우 default 로 MINGW 로 연결
 
-c. Docker image 로 virtual machine 생성 & 실행 (최초 실행시 다운로드)
+c. Docker image 로 virtual machine 생성 & 실행 (최초 실행시 다운로드) //c//Users/User 에 local path 를 넣으면 된다고 하던데, 넣어도 제대로 동작하지 않았음. 그냥 아래처럼 입력하고, 외부 코드는 브라우저에서 upload 기능으로 올려서 씀.
 
     docker run -dit -v //c//Users//User/:/media/disk -p 8888:8888 b.gcr.io/tensorflow/tensorflow:latest-devel-gpu
 
