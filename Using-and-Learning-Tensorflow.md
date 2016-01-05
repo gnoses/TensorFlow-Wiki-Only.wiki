@@ -26,6 +26,32 @@ f. ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서
 
     docker-machine ls
 
+## 2. Basic Functions
+
+matrix, constant 연산에 필요한 식들을 만들고, run 명령을 통해 한꺼번에 c 코드로 돌림
+
+state = state + 1 을 위한 예제
+
+    import tensorflow as tf
+    state = tf.Variable(0,name="counter")
+    one = tf.constant(1)
+    newValue = tf.add(state, one)
+    update = tf.assign(state, newValue)
+    initOp = tf.initialize_all_variables()
+    with tf.Session() as sess:
+        sess.run(initOp)
+        print(sess.run(state))
+        for _ in range(3):
+            sess.run(update)
+            print sess.run(state)
+
+    # result
+    0
+    1
+    2
+    3
+
+
 ## Trouble shooting
 
 a. 가끔 InteractiveSession 이 제대로 안닫혀 잘돌던 코드도 오류가 나는경우가 있다. 다시 open & close 하는 코드를 실행하고 돌리면 잘 됨.
