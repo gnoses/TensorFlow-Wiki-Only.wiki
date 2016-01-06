@@ -52,6 +52,14 @@ state = state + 1 을 위한 예제
     2
     3
 
+## 3. TensorBoard
+
+코드에서 tf log write 할 경로를 정하고 해당 경로와 함께 아래 명령 실행
+
+    tensorboard --logdir=/path/to/log-directory
+
+default port 가 6006 이라고 하는데, 처음 docker image 생성할 때 port 를 지정해도 잘 안된다.
+그냥 docker ps 로 보이는 xxxx->6006 의 에서 xxxx 포트를 브라우저에서 입력
 
 ## Trouble shooting
 
