@@ -79,7 +79,7 @@ default port 가 6006 이라고 하는데, 처음 docker image 생성할 때 por
 
 ## Trouble shooting
 
-a. 가끔 InteractiveSession 이 제대로 안닫혀 잘돌던 코드도 오류가 나는경우가 있다. 다시 open & close 하는 코드를 실행하고 돌리면 잘 됨.
+a. 가끔 InteractiveSession 이 제대로 안닫혀 잘돌던 코드도 오류가 나는경우가 있다. 다시 open & close 하는 코드를 실행하고 돌리거나 kernel restart. ㅠ ㅠ
 
     sess = tf.InteractiveSession()
     sess.close()
