@@ -2,33 +2,33 @@
 
 Tensorflow.org 에서 제공하는 Docker image (https://www.tensorflow.org/versions/master/get_started/os_setup.html#docker_install) 를 이용하여, windows에서 설치 후iPython notebook 으로 코딩
 
-a. Docker win64 toolbox 설치
+Docker win64 toolbox 설치
 
-b. Windows 의 경우 default 로 boot2docker 로 연결
+Windows 의 경우 default 로 boot2docker 로 연결
 
-c. windows folder 연결을 위해 virtual box shared folder 이용. virtual box 메뉴에서 default image (boot2docker) 의 설정에서 shared folder 를 이름 Tensorflow, 경로 d:\Tensorflow 와 같이 설정. defalut image 에 접속하여 아래 명령으로 shared folder mount
+windows folder 연결을 위해 virtual box shared folder 이용. virtual box 메뉴에서 default image (boot2docker) 의 설정에서 shared folder 를 이름 Tensorflow, 경로 d:\Tensorflow 와 같이 설정. defalut image 에 접속하여 아래 명령으로 shared folder mount
 
     sudo mkdir /Tensorflow
     sudo mount -t vboxsf Tensorflow /Tensorflow
 
-d. Docker image 로 virtual machine 생성 & 실행 (최초 실행시 다운로드) 
+Docker image 로 virtual machine 생성 & 실행 (최초 실행시 다운로드) 
 앞서 공유한 windows folder d:\Tensofrflow -> virtual box image /Tensorflow 를 Docker container 의 /media/disk 로 연결
 
     docker run -dit -v //Tensorflow/:/media/disk -p 8888 -p 6006 b.gcr.io/tensorflow/tensorflow:latest-devel-gpu
 
-d. Virtual machine 실행. 그 전에 docker ps 로 docker-id 확인. 내 경우 d61845c08e04 였슴. 앞 세자리 정도만 입력하면 됨.
+Virtual machine 실행. 그 전에 docker ps 로 docker-id 확인. 내 경우 d61845c08e04 였슴. 앞 세자리 정도만 입력하면 됨.
 
     docker exec -ti [docker-id] bash
 
-e. iPython notebook (Jupyter) 실행 
+iPython notebook (Jupyter) 실행 
 
     ipython notebook --ip='*'
 
-g. 브라우저에서 notebook 폴더 연결. 포트 번호가 32770등 연결될 수도 있슴. docker ps 로 확인
+브라우저에서 notebook 폴더 연결. 포트 번호가 32770등 연결될 수도 있슴. docker ps 로 확인
 
     http://MYIP:8888/
 
-f. ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서 확인 가능
+ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서 확인 가능
 
     docker-machine ls
 
