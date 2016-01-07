@@ -13,8 +13,9 @@ windows folder 연결을 위해 virtual box shared folder 이용. virtual box �
 
 Docker image 로 virtual machine 생성 & 실행 (최초 실행시 다운로드) 
 앞서 공유한 windows folder d:\Tensofrflow -> virtual box image /Tensorflow 를 Docker container 의 /media/disk 로 연결
+(당연히 gpu 는 사용할 수 없음)
 
-    docker run -dit -v //Tensorflow/:/media/disk -p 8888 -p 6006 b.gcr.io/tensorflow/tensorflow:latest-devel-gpu
+    docker run -dit -v //Tensorflow/:/media/disk -p 8888 -p 6006 b.gcr.io/tensorflow/tensorflow:latest
 
 Virtual machine 실행. 그 전에 docker ps 로 docker-id 확인. 내 경우 d61845c08e04 였슴. 앞 세자리 정도만 입력하면 됨.
 
