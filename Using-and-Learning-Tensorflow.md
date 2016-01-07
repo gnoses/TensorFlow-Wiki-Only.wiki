@@ -28,7 +28,7 @@ iPython notebook (Jupyter) 실행
 
     http://MYIP:8888/
 
-ip 는 localhost 가 아닌 MINGW 의 virtual ip 로써 docker console 에서 확인 가능
+ip 는 localhost 가 아닌 docker 의 virtual ip 로써 docker console 에서 확인 가능
 
     docker-machine ls
 
