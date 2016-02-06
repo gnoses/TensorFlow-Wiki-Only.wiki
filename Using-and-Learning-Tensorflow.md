@@ -21,8 +21,9 @@ Virtual machine 실행. 그 전에 docker ps 로 docker-id 확인. 내 경우 d6
 
     docker exec -ti [docker-id] bash
 
-iPython notebook (Jupyter) 실행 
+/media/disk로 이동 후. iPython notebook (Jupyter) 실행 
 
+    cd /media/disk
     ipython notebook --ip='*'
 
 브라우저에서 notebook 폴더 연결. 포트 번호가 32770등 연결될 수도 있슴. docker ps 로 확인
